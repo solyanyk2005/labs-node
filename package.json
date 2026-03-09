@@ -1,0 +1,11 @@
+{
+  "name": "lab2-node-process",
+  "version": "1.0.0",
+  "description": "Lab 2 - Node.js process, signals, environment config",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
