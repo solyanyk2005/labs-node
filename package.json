@@ -1,0 +1,40 @@
+{
+  "name": "book-catalog-api",
+  "version": "1.0.0",
+  "description": "Lab 3 Node.js modular API",
+  "main": "app.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "imports": {
+    "#controllers/*": "./controllers/*.js",
+    "#routes/*": "./routes/*.js",
+    "#services/*": "./services/*.js",
+    "#repositories/*": "./repositories/*.js",
+    "#validators/*": "./validators/*.js",
+    "#config": "./config/config.js",
+    "#utils/*": "./utils/*.js",
+    "#constants/*": "./constants/*.js",
+    "#data": "./data/books.js"
+  },
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "npm run lint && npm run format:check",
+    "predev": "npm run check"
+  },
+  "dependencies": {
+    "ajv": "^8.12.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "nodemon": "^3.1.0"
+  }
+}
